@@ -79,8 +79,8 @@ ask me:    why UNION ALL beat a JOIN
 ### Profitara · retail BI & customer analytics
 
 <p align="center">
-  <img src="./assets/projects/profitara/02_health_scorecard.png" width="49%" alt="Profitara executive health scorecard" />
-  <img src="./assets/projects/profitara/06_rfm_scatter.png" width="49%" alt="Profitara RFM segmentation" />
+  <img src="./assets/projects/profitara/06_rfm_scatter.png" height="176" alt="Profitara RFM segmentation" />
+  <img src="./assets/projects/profitara/04_churn_distribution.png" height="176" alt="Profitara churn risk distribution" />
 </p>
 
 > **Question:** in a thin-margin retail business, which customers are worth protecting, and which discounts are burning money?
@@ -98,8 +98,8 @@ ask me:    why UNION ALL beat a JOIN
 ### Naukri Saaf · ghost job detection
 
 <p align="center">
-  <img src="./assets/projects/naukri-saaf/01_macro_risk_overview.png" width="49%" alt="Naukri Saaf risk overview dashboard" />
-  <img src="./assets/projects/naukri-saaf/03_extension_live_on_indeed.png" width="49%" alt="Naukri Saaf Chrome extension running on Indeed" />
+  <img src="./assets/projects/naukri-saaf/01_macro_risk_overview.png" height="172" alt="Naukri Saaf risk overview dashboard" />
+  <img src="./assets/projects/naukri-saaf/03_extension_live_on_indeed.png" height="172" alt="Naukri Saaf Chrome extension running on Indeed" />
 </p>
 
 > **Question:** how many job ads are never meant to be filled, and can a job seeker spot them before applying?
@@ -117,8 +117,8 @@ ask me:    why UNION ALL beat a JOIN
 ### KAVACH · security-governed agentic AI DevOps
 
 <p align="center">
-  <img src="./assets/projects/kavach/01_Final_Test_Suite_164_Passed.png" width="49%" alt="KAVACH test suite with 164 tests passing" />
-  <img src="./assets/projects/kavach/Change_Impact_Analysis.png" width="49%" alt="KAVACH change impact analysis" />
+  <img src="./assets/projects/kavach/figure1_architecture.png" height="166" alt="KAVACH architecture" />
+  <img src="./assets/projects/kavach/02_CI_Security_Gate_PASS.png" height="166" alt="KAVACH CI security gate passing" />
 </p>
 
 > **Question:** if an AI agent writes code, what stops it leaking secrets or quietly breaking something three files away?
