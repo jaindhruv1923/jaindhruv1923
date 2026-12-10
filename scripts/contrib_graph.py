@@ -62,12 +62,12 @@ text{{font-family:{FONT};fill:#8b949e;font-size:11px}}
 .s{{fill:#c9d1d9;font-size:12px}}
 .c{{opacity:0;transform-box:fill-box;transform-origin:center;animation:pop .45s ease-out forwards}}
 @keyframes pop{{0%{{opacity:0;transform:scale(.2)}}70%{{opacity:1;transform:scale(1.15)}}100%{{opacity:1;transform:scale(1)}}}}
-.on{{animation:pop .45s ease-out forwards, wave 7s ease-in-out infinite}}
-@keyframes wave{{0%,100%{{filter:brightness(1)}}8%{{filter:brightness(1.9)}}16%{{filter:brightness(1)}}}}
+.on{{animation:pop .45s ease-out forwards, wave 4.5s ease-in-out infinite}}
+@keyframes wave{{0%,100%{{filter:brightness(1);transform:scale(1)}}10%{{filter:brightness(2.1);transform:scale(1.18)}}22%{{filter:brightness(1);transform:scale(1)}}}}
 .today{{animation:pop .45s ease-out forwards, glow 2.4s ease-in-out infinite}}
 @keyframes glow{{0%,100%{{opacity:1}}50%{{opacity:.35}}}}
-.sweep{{animation:sweep 7s linear infinite}}
-@keyframes sweep{{0%{{transform:translateX(0)}}45%{{transform:translateX({W + 160}px)}}100%{{transform:translateX({W + 160}px)}}}}
+.sweep{{animation:sweep 4.5s linear infinite}}
+@keyframes sweep{{from{{transform:translateX(0)}}to{{transform:translateX({W + 160}px)}}}}
 </style>""")
 o.append(f'<rect width="{W}" height="{H}" rx="12" fill="#0d1117"/>')
 o.append(f'<text x="{LEFT}" y="26" class="t">{total} contributions in the last year</text>')
@@ -90,7 +90,7 @@ last_date = max(d for d, _ in cells.values())
 for (c, r), (date, level) in sorted(cells.items()):
     x, y = LEFT + c * (CELL + GAP), TOP + r * (CELL + GAP)
     delay = 0.25 + c * 0.045 + r * 0.012
-    wave = 7 - 0.56 + 3.15 * (x + 120) / (W + 160)  # cell peaks just as the 7s sweep passes over it
+    wave = 4.5 - 0.45 + 4.5 * (x + 60) / (W + 160)  # cell peaks just as the 4.5s sweep passes over it
     cls = "c today" if date == last_date else ("c on" if level > 0 else "c")
     n = counts.get((c, r))
     tip = f"{n} contribution{'s' if n != 1 else ''} on {date}" if n is not None else date
@@ -99,7 +99,7 @@ for (c, r), (date, level) in sorted(cells.items()):
 
 # a soft light bar that sweeps across once while the cells appear
 o.append(f'<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#e3b341" stop-opacity="0"/>'
-         f'<stop offset=".5" stop-color="#e3b341" stop-opacity=".18"/><stop offset="1" stop-color="#e3b341" stop-opacity="0"/></linearGradient></defs>')
+         f'<stop offset=".5" stop-color="#e3b341" stop-opacity=".32"/><stop offset="1" stop-color="#e3b341" stop-opacity="0"/></linearGradient></defs>')
 o.append(f'<rect class="sweep" x="-120" y="{TOP - 4}" width="80" height="{7 * (CELL + GAP) + 4}" fill="url(#g)"/>')
 
 fy = TOP + 7 * (CELL + GAP) + 26
