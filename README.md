@@ -146,14 +146,37 @@ ask me:    why UNION ALL beat a JOIN
 
 <br/>
 
-<img src="./sections/05.svg" width="100%" alt="05 how I work" />
+<img src="./sections/05.svg" width="100%" alt="05 changelog" />
 
-```text
-1. reconcile first   a number isn't done until it matches the source table
-2. say what's wrong  bad data gets flagged and written up, not smoothed over in a chart
-3. pick the shape    stack with UNION ALL, join only on one-row-per-key data
-4. write it down     every task ends with notes someone else can follow
+<sub>I treat myself like software: small releases, shipped often, nothing marked stable for long.</sub>
+
+```diff
+@@ v0.1 · 2023 @@  boot
++ started B.Tech CSE (AI & Data Science) at BML Munjal University
++ first lines of Python, first SELECT * FROM
+
+@@ v0.4 · 2025 – early 2026 @@  widening the surface
++ design side: Figma components, customer personas, storyboarding
++ security side: IoT interface & data security (CertNexus)
+
+@@ v0.7 · Jun – Oct 2026 @@  the build sprint
++ Microsoft Power BI track: ETL, data modelling, DAX, report design
++ shipped Profitara, Naukri Saaf and KAVACH end to end
++ Research & Strategy Intern, Udaghosh Social Welfare Society
+- removed: tutorial numbers in my own READMEs. if a notebook didn't compute it, it's gone
+
+@@ v0.9 · Oct 2026 → now @@  production
++ Data Intern at Digii Campus: live multi-tenant SQL, Superset, Zoho Analytics, Trino
++ learned the hard way: stack with UNION ALL, join only one-row-per-key data
++ reconcile every total against the source before anyone else sees it
+
+@@ v1.0 · next @@  compiling…
++ full-time Data Analyst role
++ deeper statistics: experiment design, causal thinking
++ faster SQL on big tables: query plans, indexing, partitioning
 ```
+
+<sub><code>$ git log --oneline me | wc -l  →  still counting</code></sub>
 
 <br/>
 
