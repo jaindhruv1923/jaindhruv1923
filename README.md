@@ -14,11 +14,7 @@
 
 <br/>
 
-```
-╭──────────────────────────────────────────────────────────────────────────╮
-│  01 ▸ about                                                              │
-╰──────────────────────────────────────────────────────────────────────────╯
-```
+<img src="./sections/01.svg" width="100%" alt="01 about" />
 
 <table>
 <tr>
@@ -48,11 +44,7 @@ looking:   full-time Data Analyst roles
 
 <br/>
 
-```
-╭──────────────────────────────────────────────────────────────────────────╮
-│  02 ▸ at digii campus                                                    │
-╰──────────────────────────────────────────────────────────────────────────╯
-```
+<img src="./sections/02.svg" width="100%" alt="02 at digii campus" />
 
 - **Weekly movement report, live database.** Wrote the SQL for a per-student weekly summary of campus gate activity in **Apache Superset**, running on a live multi-tenant MySQL database. Conditional aggregation turns a raw row-per-punch log into one clean row per student per week, and the totals are reconciled against the source before it ships.
 - **Consumable Assets dashboard.** Designed a 4-tab dashboard in **Zoho Analytics** on Trino data. Three source tables are stacked with `UNION ALL` instead of joined, so purchases and handovers are never double-counted, with KPIs for usage %, expired spend and reorder quantity.
@@ -61,11 +53,7 @@ looking:   full-time Data Analyst roles
 
 <br/>
 
-```
-╭──────────────────────────────────────────────────────────────────────────╮
-│  03 ▸ featured projects                                                  │
-╰──────────────────────────────────────────────────────────────────────────╯
-```
+<img src="./sections/03.svg" width="100%" alt="03 featured projects" />
 
 ### Profitara · retail BI & customer analytics
 
@@ -122,11 +110,7 @@ looking:   full-time Data Analyst roles
 
 <br/>
 
-```
-╭──────────────────────────────────────────────────────────────────────────╮
-│  04 ▸ toolkit                                                            │
-╰──────────────────────────────────────────────────────────────────────────╯
-```
+<img src="./sections/04.svg" width="100%" alt="04 toolkit" />
 
 <div align="center">
 
@@ -149,11 +133,7 @@ looking:   full-time Data Analyst roles
 
 <br/>
 
-```
-╭──────────────────────────────────────────────────────────────────────────╮
-│  05 ▸ timeline                                                           │
-╰──────────────────────────────────────────────────────────────────────────╯
-```
+<img src="./sections/05.svg" width="100%" alt="05 timeline" />
 
 ```text
 2026 Oct ─●─ now    Data Intern                     Digii Campus (formerly CollPoll) · Bengaluru
@@ -179,11 +159,7 @@ looking:   full-time Data Analyst roles
 
 <br/>
 
-```
-╭──────────────────────────────────────────────────────────────────────────╮
-│  06 ▸ activity                                                           │
-╰──────────────────────────────────────────────────────────────────────────╯
-```
+<img src="./sections/06.svg" width="100%" alt="06 activity" />
 
 <div align="center">
 

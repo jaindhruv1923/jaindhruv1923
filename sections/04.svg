@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="44" viewBox="0 0 900 44" role="img" aria-label="04 toolkit">
+<style>text{font-family:Consolas, Menlo, 'DejaVu Sans Mono', 'Courier New', monospace;font-size:17px;white-space:pre}.d{fill:#8b949e}.n{fill:#d29922;font-weight:bold}.l{fill:#d29922}</style>
+<defs>
+<clipPath id="a"><rect x="0" y="0" height="44" width="0"><animate attributeName="width" from="0" to="173.2" begin="0.2s" dur="0.50s" fill="freeze"/></rect></clipPath>
+<clipPath id="b"><rect x="163.2" y="0" height="44" width="0"><animate attributeName="width" from="0" to="900" begin="0.70s" dur="0.9s" fill="freeze"/></rect></clipPath>
+</defs>
+<text x="10" y="28" clip-path="url(#a)"><tspan class="d">── </tspan><tspan class="n">04</tspan><tspan class="d"> ▸ </tspan><tspan class="l">toolkit</tspan></text>
+<text x="173.2" y="28" class="d" clip-path="url(#b)">──────────────────────────────────────────────────────────────────────</text>
+</svg>
