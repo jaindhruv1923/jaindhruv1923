@@ -1,0 +1,113 @@
+"""Draw an animated contribution graph SVG from a user's public GitHub contribution calendar.
+
+Usage: python contrib_graph.py <github_user> <output.svg>
+Needs no token: it reads the same public calendar shown on the profile page.
+"""
+import datetime as dt
+import html
+import re
+import sys
+import urllib.request
+
+USER, OUT = sys.argv[1], sys.argv[2]
+
+req = urllib.request.Request(
+    f"https://github.com/users/{USER}/contributions",
+    headers={"User-Agent": "profile-graph-script"},
+)
+page = urllib.request.urlopen(req, timeout=30).read().decode("utf-8")
+
+# Each day cell: <td ... data-date="YYYY-MM-DD" id="contribution-day-component-R-C" data-level="N" ...>
+cells = {}
+for m in re.finditer(r'<td[^>]*?data-date="([\d-]+)"[^>]*?id="contribution-day-component-(\d+)-(\d+)"[^>]*?data-level="(\d)"', page):
+    date, row, col, level = m.group(1), int(m.group(2)), int(m.group(3)), int(m.group(4))
+    cells[(col, row)] = (date, level)
+if not cells:  # attribute order fallback
+    for m in re.finditer(r'<td[^>]*?id="contribution-day-component-(\d+)-(\d+)"[^>]*?data-date="([\d-]+)"[^>]*?data-level="(\d)"', page):
+        row, col, date, level = int(m.group(1)), int(m.group(2)), m.group(3), int(m.group(4))
+        cells[(col, row)] = (date, level)
+if not cells:
+    sys.exit("could not read the contribution calendar")
+
+# per-day counts from the tooltips, keyed by the cell id
+counts = {}
+for m in re.finditer(r'<tool-tip[^>]*for="contribution-day-component-(\d+)-(\d+)"[^>]*>([^<]*)</tool-tip>', page):
+    row, col, text = int(m.group(1)), int(m.group(2)), html.unescape(m.group(3)).strip()
+    n = re.match(r"(\d+) contribution", text)
+    counts[(col, row)] = int(n.group(1)) if n else 0
+
+total_m = re.search(r"([\d,]+)\s+contributions?\s+in the last year", page)
+total = total_m.group(1) if total_m else str(sum(counts.values()))
+active_days = sum(1 for v in counts.values() if v > 0) if counts else sum(1 for _, l in cells.values() if l > 0)
+
+# longest streak of consecutive active days
+days = sorted((d, l) for d, l in cells.values())
+best = cur = 0
+for _, l in days:
+    cur = cur + 1 if l > 0 else 0
+    best = max(best, cur)
+
+ncols = max(c for c, _ in cells) + 1
+CELL, GAP, LEFT, TOP = 11, 3, 40, 48
+W = LEFT + ncols * (CELL + GAP) + 20
+H = TOP + 7 * (CELL + GAP) + 62
+PAL = ["#161b22", "#0e4429", "#006d32", "#26a641", "#39d353"]
+FONT = "Consolas, Menlo, 'DejaVu Sans Mono', monospace"
+
+o = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" '
+     f'aria-label="{total} contributions in the last year">']
+o.append(f"""<style>
+text{{font-family:{FONT};fill:#8b949e;font-size:11px}}
+.t{{fill:#e3b341;font-size:13px;font-weight:bold}}
+.s{{fill:#c9d1d9;font-size:12px}}
+.c{{opacity:0;transform-box:fill-box;transform-origin:center;animation:pop .45s ease-out forwards}}
+@keyframes pop{{0%{{opacity:0;transform:scale(.2)}}70%{{opacity:1;transform:scale(1.15)}}100%{{opacity:1;transform:scale(1)}}}}
+.today{{animation:pop .45s ease-out forwards, glow 2.4s ease-in-out 4s infinite}}
+@keyframes glow{{0%,100%{{opacity:1}}50%{{opacity:.35}}}}
+.sweep{{animation:sweep 3.2s ease-in-out .2s forwards}}
+@keyframes sweep{{from{{transform:translateX(0)}}to{{transform:translateX({W}px)}}}}
+</style>""")
+o.append(f'<rect width="{W}" height="{H}" rx="12" fill="#0d1117"/>')
+o.append(f'<text x="{LEFT}" y="26" class="t">{total} contributions in the last year</text>')
+
+# month labels along the top
+seen = set()
+for (c, r), (date, _) in sorted(cells.items()):
+    if r != 0:
+        continue
+    d = dt.date.fromisoformat(date)
+    key = (d.year, d.month)
+    if key in seen or d.day > 7:
+        continue
+    seen.add(key)
+    o.append(f'<text x="{LEFT + c * (CELL + GAP)}" y="{TOP - 6}">{d.strftime("%b")}</text>')
+for r, name in ((1, "Mon"), (3, "Wed"), (5, "Fri")):
+    o.append(f'<text x="8" y="{TOP + r * (CELL + GAP) + 9}">{name}</text>')
+
+last_date = max(d for d, _ in cells.values())
+for (c, r), (date, level) in sorted(cells.items()):
+    x, y = LEFT + c * (CELL + GAP), TOP + r * (CELL + GAP)
+    delay = 0.25 + c * 0.045 + r * 0.012
+    cls = "c today" if date == last_date else "c"
+    n = counts.get((c, r))
+    tip = f"{n} contribution{'s' if n != 1 else ''} on {date}" if n is not None else date
+    o.append(f'<rect class="{cls}" style="animation-delay:{delay:.2f}s" x="{x}" y="{y}" width="{CELL}" height="{CELL}" rx="2.5" '
+             f'fill="{PAL[level]}"><title>{tip}</title></rect>')
+
+# a soft light bar that sweeps across once while the cells appear
+o.append(f'<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#e3b341" stop-opacity="0"/>'
+         f'<stop offset=".5" stop-color="#e3b341" stop-opacity=".18"/><stop offset="1" stop-color="#e3b341" stop-opacity="0"/></linearGradient></defs>')
+o.append(f'<rect class="sweep" x="-80" y="{TOP - 4}" width="80" height="{7 * (CELL + GAP) + 4}" fill="url(#g)"/>')
+
+fy = TOP + 7 * (CELL + GAP) + 26
+o.append(f'<text x="{LEFT}" y="{fy}" class="s">active days: {active_days}   ·   longest streak: {best} days   ·   updated {dt.date.today().isoformat()}</text>')
+lx = W - 20 - 5 * (CELL + 4) - 70
+o.append(f'<text x="{lx}" y="{fy}">less</text>')
+for i, col in enumerate(PAL):
+    o.append(f'<rect x="{lx + 32 + i * (CELL + 4)}" y="{fy - 10}" width="{CELL}" height="{CELL}" rx="2.5" fill="{col}"/>')
+o.append(f'<text x="{lx + 32 + 5 * (CELL + 4) + 4}" y="{fy}">more</text>')
+o.append("</svg>")
+
+with open(OUT, "w", encoding="utf-8") as f:
+    f.write("\n".join(o))
+print(f"wrote {OUT}: {len(cells)} days, total {total}, active {active_days}, streak {best}")

@@ -20,9 +20,9 @@
 <tr>
 <td width="58%" valign="top">
 
-I'm a **Data Intern at Digii Campus** (formerly CollPoll), a higher-education SaaS platform used by colleges across India. I write SQL against **live, multi-tenant production databases** and turn it into the reports and dashboards that college admins open every day.
+I'm a **Data Intern at Digii Campus** (formerly CollPoll), a higher-education SaaS platform that runs admissions, academics, attendance, exams and campus operations for colleges across India. My job is the layer between the database and the people who make decisions: I write SQL against **live, multi-tenant production databases** and turn it into the reports and dashboards that college admins open every day.
 
-Outside work I build end-to-end analytics projects: scrape or generate the data, clean it, model it, and ship it as something a non-technical person can use, from Power BI reports to a Chrome extension.
+Outside work I build end-to-end analytics projects. I scrape or generate the data, clean it, model it, and ship it as something a non-technical person can actually use, from a Power BI report to a Chrome extension that runs on a job board.
 
 Final-year **B.Tech CSE (AI & Data Science)** at BML Munjal University, graduating 2027.
 
@@ -35,7 +35,9 @@ based:     Bengaluru, India
 studying:  B.Tech CSE (AI & DS) · '27
 strongest: SQL · Power BI · Python
 learning:  query tuning · BI modelling
+           data stack (Trino, Superset)
 looking:   full-time Data Analyst roles
+ask me:    why UNION ALL beat a JOIN
 ```
 
 </td>
@@ -46,14 +48,33 @@ looking:   full-time Data Analyst roles
 
 <img src="./sections/02.svg" width="100%" alt="02 at digii campus" />
 
-- **Weekly movement report, live database.** Wrote the SQL for a per-student weekly summary of campus gate activity in **Apache Superset**, running on a live multi-tenant MySQL database. Conditional aggregation turns a raw row-per-punch log into one clean row per student per week, and the totals are reconciled against the source before it ships.
-- **Consumable Assets dashboard.** Designed a 4-tab dashboard in **Zoho Analytics** on Trino data. Three source tables are stacked with `UNION ALL` instead of joined, so purchases and handovers are never double-counted, with KPIs for usage %, expired spend and reorder quantity.
-- **Data quality, not just charts.** Validation surfaced duplicate records, items with no reorder level and legacy KPI cards reporting **191% utilisation**, all flagged back to the product team.
-- **Rollouts.** Mapping which datasets each dashboard depends on, so analytics can be switched on for new client institutions.
+**The setup.** Every college on the platform is its own tenant, so each query has to run against the right college's data and nobody else's. Light, live reports read the production database directly; heavier analysis runs on a separate analytics warehouse.
+
+**What I've shipped and worked on**
+
+- **Weekly movement report on a live database.** Wrote the SQL for a per-student weekly summary of campus gate activity in **Apache Superset**. Conditional aggregation (`CASE WHEN` + `GROUP BY`) turns a raw row-per-punch log into one clean row per student per week, with entry, exit and exception counts. Totals are reconciled against the source before anything ships, then the query is published as a reusable dataset and chart.
+- **Consumable Assets dashboard.** Designed a 4-tab dashboard (summary, reorder, spend & expiry, usage) in **Zoho Analytics** on Trino data. Three source tables are stacked with `UNION ALL` instead of joined, so one item's purchases and handovers can never multiply each other. Aggregate formulas give usage %, expired-spend % and reorder quantity, and three dashboard-wide filters drive every tab.
+- **Data quality, not just charts.** Validation surfaced duplicate handover rows, items with no reorder level, and legacy KPI cards reporting **191% utilisation**. Each one was written up and flagged to the product team instead of being hidden in a chart.
+- **Dashboard rollouts.** Mapping which datasets each dashboard depends on, module by module, so analytics can be switched on for new client institutions.
 
 <br/>
 
-<img src="./sections/03.svg" width="100%" alt="03 featured projects" />
+<img src="./sections/03.svg" width="100%" alt="03 daily log" />
+
+<sub>What I worked on recently, updated from the command line after work. Client details stay private.</sub>
+
+<!--LOG:START-->
+| day | what I worked on |
+|:--|:--|
+| `2026-12-10` Thu | Walked my team through the Consumable Assets dashboard and the SQL behind it |
+| `2026-12-09` Wed | Mapped dashboards to their source datasets by module for a new client rollout |
+| `2026-12-08` Tue | Built the Consumable Assets dashboard in Zoho Analytics: 4 tabs, one UNION ALL query table |
+| `2026-12-07` Mon | Explored the asset tables on Trino and designed the dashboard layout and formulas |
+<!--LOG:END-->
+
+<br/>
+
+<img src="./sections/04.svg" width="100%" alt="04 featured projects" />
 
 ### Profitara · retail BI & customer analytics
 
@@ -93,12 +114,27 @@ looking:   full-time Data Analyst roles
 
 <br/>
 
-<details>
-<summary><b>More projects: KAVACH · Archon Copilot · Grilli</b></summary>
+### KAVACH · security-governed agentic AI DevOps
+
+<p align="center">
+  <img src="./assets/projects/kavach/01_Final_Test_Suite_164_Passed.png" width="49%" alt="KAVACH test suite with 164 tests passing" />
+  <img src="./assets/projects/kavach/Change_Impact_Analysis.png" width="49%" alt="KAVACH change impact analysis" />
+</p>
+
+> **Question:** if an AI agent writes code, what stops it leaking secrets or quietly breaking something three files away?
+
+- A **deterministic security gate** runs before any agent output is accepted: a PII and credential scanner (**F1 = 1.00**) and prompt-injection checks.
+- An **AST call-graph analyser** shows the blast radius of a change: which functions call the code being modified.
+- **164/164 pytest tests** passing in a GitHub Actions CI gate.
+
+[![Repo](https://img.shields.io/badge/code-repository-181717?style=flat-square&logo=github)](https://github.com/jaindhruv1923/KAVACH)
+![Stack](https://img.shields.io/badge/Python_·_FastAPI_·_Qdrant_·_Gemini_·_pytest-30363D?style=flat-square)
+
 <br/>
 
-**KAVACH · security-governed agentic AI DevOps.** A deterministic security gate that runs before any AI agent's code is accepted: a PII scanner (F1 = 1.00), an AST call-graph analyser that shows the blast radius of a change, and **164/164 passing pytest tests** in CI. Python · FastAPI · Qdrant · Gemini · Ollama.
-[Repository →](https://github.com/jaindhruv1923/KAVACH)
+<details>
+<summary><b>More projects: Archon Copilot · Grilli</b></summary>
+<br/>
 
 **Archon Copilot · AI IDE with hybrid RAG.** BM25 keyword search plus dense embeddings plus a cross-encoder reranker, benchmarked on **78 question-answer pairs** with a local LLM judge. Next.js · FastAPI · ChromaDB · Ollama.
 [Repository →](https://github.com/jaindhruv1923/ARCHON)
@@ -110,7 +146,18 @@ looking:   full-time Data Analyst roles
 
 <br/>
 
-<img src="./sections/04.svg" width="100%" alt="04 toolkit" />
+<img src="./sections/05.svg" width="100%" alt="05 how I work" />
+
+```text
+1. reconcile first   a number isn't done until it matches the source table
+2. say what's wrong  bad data gets flagged and written up, not smoothed over in a chart
+3. pick the shape    stack with UNION ALL, join only on one-row-per-key data
+4. write it down     every task ends with notes someone else can follow
+```
+
+<br/>
+
+<img src="./sections/06.svg" width="100%" alt="06 toolkit" />
 
 <div align="center">
 
@@ -133,7 +180,7 @@ looking:   full-time Data Analyst roles
 
 <br/>
 
-<img src="./sections/05.svg" width="100%" alt="05 timeline" />
+<img src="./sections/07.svg" width="100%" alt="07 timeline" />
 
 ```text
 2026 Oct ─●─ now    Data Intern                     Digii Campus (formerly CollPoll) · Bengaluru
@@ -159,14 +206,11 @@ looking:   full-time Data Analyst roles
 
 <br/>
 
-<img src="./sections/06.svg" width="100%" alt="06 activity" />
+<img src="./sections/08.svg" width="100%" alt="08 activity" />
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jaindhruv1923/jaindhruv1923/output/github-contribution-grid-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/jaindhruv1923/jaindhruv1923/output/github-contribution-grid-snake.svg" alt="Contribution graph being eaten by a snake" />
-</picture>
+<img src="https://raw.githubusercontent.com/jaindhruv1923/jaindhruv1923/output/contrib.svg" width="100%" alt="Contribution graph for the last year" />
 
 <br/><br/>
 
