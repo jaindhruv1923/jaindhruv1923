@@ -7,12 +7,13 @@ import datetime as dt
 import html
 import re
 import sys
+import urllib.parse
 import urllib.request
 
 USER, OUT = sys.argv[1], sys.argv[2]
 
 req = urllib.request.Request(
-    f"https://github.com/users/{USER}/contributions",
+    f"https://github.com/users/{urllib.parse.quote(USER)}/contributions",
     headers={"User-Agent": "profile-graph-script"},
 )
 page = urllib.request.urlopen(req, timeout=30).read().decode("utf-8")
