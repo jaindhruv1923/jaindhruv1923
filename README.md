@@ -20,7 +20,7 @@
 <tr>
 <td width="58%" valign="top">
 
-I'm a **Data Intern at Digii Campus** (formerly CollPoll), a higher-education SaaS platform that runs admissions, academics, attendance, exams and campus operations for colleges across India. My job is the layer between the database and the people who make decisions: I write SQL against **live, multi-tenant production databases** and turn it into the reports and dashboards that college admins open every day.
+I'm a **Data Intern at Digii Campus** (formerly CollPoll), a higher-education SaaS platform for colleges across India. I write SQL and build the reports and dashboards that help teams make decisions.
 
 Outside work I build end-to-end analytics projects. I scrape or generate the data, clean it, model it, and ship it as something a non-technical person can actually use, from a Power BI report to a Chrome extension that runs on a job board.
 
@@ -35,9 +35,9 @@ based:     Bengaluru, India
 studying:  B.Tech CSE (AI & DS) · '27
 strongest: SQL · Power BI · Python
 learning:  query tuning · BI modelling
-           data stack (Trino, Superset)
+           BI tooling
 looking:   full-time Data Analyst roles
-ask me:    why UNION ALL beat a JOIN
+ask me:    how I check a number before sharing it
 ```
 
 </td>
@@ -48,14 +48,12 @@ ask me:    why UNION ALL beat a JOIN
 
 <img src="./sections/02.svg" width="100%" alt="02 at digii campus" />
 
-**The setup.** Every college on the platform is its own tenant, so each query has to run against the right college's data and nobody else's. Light, live reports read the production database directly; heavier analysis runs on a separate analytics warehouse.
+**What I work on**
 
-**What I've shipped and worked on**
-
-- **Weekly movement report on a live database.** Wrote the SQL for a per-student weekly summary of campus gate activity in **Apache Superset**. Conditional aggregation (`CASE WHEN` + `GROUP BY`) turns a raw row-per-punch log into one clean row per student per week, with entry, exit and exception counts. Totals are reconciled against the source before anything ships, then the query is published as a reusable dataset and chart.
-- **Consumable Assets dashboard.** Designed a 4-tab dashboard (summary, reorder, spend & expiry, usage) in **Zoho Analytics** on Trino data. Three source tables are stacked with `UNION ALL` instead of joined, so one item's purchases and handovers can never multiply each other. Aggregate formulas give usage %, expired-spend % and reorder quantity, and three dashboard-wide filters drive every tab.
-- **Data quality, not just charts.** Validation surfaced duplicate handover rows, items with no reorder level, and legacy KPI cards reporting **191% utilisation**. Each one was written up and flagged to the product team instead of being hidden in a chart.
-- **Dashboard rollouts.** Mapping which datasets each dashboard depends on, module by module, so analytics can be switched on for new client institutions.
+- **Reports.** Writing SQL that turns raw records into clear summaries.
+- **Dashboards.** Designing views that make day-to-day numbers easy to read.
+- **Accuracy.** Checking figures against their source before they are shared.
+- **Teamwork.** Working with product and engineering teams on dashboard rollouts.
 
 <br/>
 
@@ -66,10 +64,10 @@ ask me:    why UNION ALL beat a JOIN
 <!--LOG:START-->
 | day | what I worked on |
 |:--|:--|
-| `2026-12-10` Thu | Walked my team through the Consumable Assets dashboard and the SQL behind it |
-| `2026-12-09` Wed | Mapped dashboards to their source datasets by module for a new client rollout |
-| `2026-12-08` Tue | Built the Consumable Assets dashboard in Zoho Analytics: 4 tabs, one UNION ALL query table |
-| `2026-12-07` Mon | Explored the asset tables on Trino and designed the dashboard layout and formulas |
+| `2026-12-10` Thu | Walked my team through a dashboard I built |
+| `2026-12-09` Wed | Helped prepare dashboards for a rollout |
+| `2026-12-08` Tue | Built a dashboard and checked its numbers |
+| `2026-12-07` Mon | Planned a dashboard layout and its measures |
 <!--LOG:END-->
 
 <br/>
@@ -166,7 +164,7 @@ ask me:    why UNION ALL beat a JOIN
 - removed: tutorial numbers in my own READMEs. if a notebook didn't compute it, it's gone
 
 @@ v0.9 · Oct 2026 → now @@  production
-+ Data Intern at Digii Campus: live multi-tenant SQL, Superset, Zoho Analytics, Trino
++ Data Intern at Digii Campus: SQL reports and BI dashboards
 + learned the hard way: stack with UNION ALL, join only one-row-per-key data
 + reconcile every total against the source before anyone else sees it
 
@@ -207,7 +205,7 @@ ask me:    why UNION ALL beat a JOIN
 
 ```text
 2026 Oct ─●─ now    Data Intern                     Digii Campus (formerly CollPoll) · Bengaluru
-          │         SQL on live multi-tenant DBs · Superset reports · Zoho Analytics dashboards
+          │         SQL reports and BI dashboards
           │
 2026 Jul ─●─ Oct    Research & Strategy Intern      Udaghosh Social Welfare Society · Remote
           │         Higher-education research · comparative analysis · strategy reports
