@@ -1,0 +1,414 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="802" height="208" viewBox="0 0 802 208" role="img" aria-label="853 contributions in the last year">
+<style>
+text{font-family:Consolas, Menlo, 'DejaVu Sans Mono', monospace;fill:#8b949e;font-size:11px}
+.t{fill:#e3b341;font-size:13px;font-weight:bold}
+.s{fill:#c9d1d9;font-size:12px}
+.c{opacity:0;transform-box:fill-box;transform-origin:center;animation:pop .45s ease-out forwards}
+@keyframes pop{0%{opacity:0;transform:scale(.2)}70%{opacity:1;transform:scale(1.15)}100%{opacity:1;transform:scale(1)}}
+.on{animation:pop .45s ease-out forwards, wave 4.5s ease-in-out infinite}
+@keyframes wave{0%,100%{filter:brightness(1);transform:scale(1)}10%{filter:brightness(2.1);transform:scale(1.18)}22%{filter:brightness(1);transform:scale(1)}}
+.today{animation:pop .45s ease-out forwards, glow 2.4s ease-in-out infinite}
+@keyframes glow{0%,100%{opacity:1}50%{opacity:.35}}
+.sweep{animation:sweep 4.5s linear infinite}
+@keyframes sweep{from{transform:translateX(0)}to{transform:translateX(962px)}}
+</style>
+<rect width="802" height="208" rx="12" fill="#0d1117"/>
+<text x="40" y="26" class="t">853 contributions in the last year</text>
+<text x="40" y="42">Dec</text>
+<text x="96" y="42">Jan</text>
+<text x="152" y="42">Feb</text>
+<text x="208" y="42">Mar</text>
+<text x="278" y="42">Apr</text>
+<text x="334" y="42">May</text>
+<text x="404" y="42">Jun</text>
+<text x="460" y="42">Jul</text>
+<text x="516" y="42">Aug</text>
+<text x="586" y="42">Sep</text>
+<text x="642" y="42">Oct</text>
+<text x="698" y="42">Nov</text>
+<text x="768" y="42">Dec</text>
+<text x="8" y="71">Mon</text>
+<text x="8" y="99">Wed</text>
+<text x="8" y="127">Fri</text>
+<rect class="c" style="animation-delay:0.25s" x="40" y="48" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2025-12-07</title></rect>
+<rect class="c" style="animation-delay:0.26s" x="40" y="62" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2025-12-08</title></rect>
+<rect class="c" style="animation-delay:0.27s" x="40" y="76" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2025-12-09</title></rect>
+<rect class="c" style="animation-delay:0.29s" x="40" y="90" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2025-12-10</title></rect>
+<rect class="c" style="animation-delay:0.30s" x="40" y="104" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2025-12-11</title></rect>
+<rect class="c" style="animation-delay:0.31s" x="40" y="118" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2025-12-12</title></rect>
+<rect class="c" style="animation-delay:0.32s" x="40" y="132" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2025-12-13</title></rect>
+<rect class="c" style="animation-delay:0.29s" x="54" y="48" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2025-12-14</title></rect>
+<rect class="c" style="animation-delay:0.31s" x="54" y="62" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2025-12-15</title></rect>
+<rect class="c" style="animation-delay:0.32s" x="54" y="76" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2025-12-16</title></rect>
+<rect class="c" style="animation-delay:0.33s" x="54" y="90" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2025-12-17</title></rect>
+<rect class="c" style="animation-delay:0.34s" x="54" y="104" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2025-12-18</title></rect>
+<rect class="c" style="animation-delay:0.35s" x="54" y="118" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2025-12-19</title></rect>
+<rect class="c" style="animation-delay:0.37s" x="54" y="132" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2025-12-20</title></rect>
+<rect class="c" style="animation-delay:0.34s" x="68" y="48" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2025-12-21</title></rect>
+<rect class="c" style="animation-delay:0.35s" x="68" y="62" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2025-12-22</title></rect>
+<rect class="c" style="animation-delay:0.36s" x="68" y="76" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2025-12-23</title></rect>
+<rect class="c" style="animation-delay:0.38s" x="68" y="90" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2025-12-24</title></rect>
+<rect class="c" style="animation-delay:0.39s" x="68" y="104" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2025-12-25</title></rect>
+<rect class="c" style="animation-delay:0.40s" x="68" y="118" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2025-12-26</title></rect>
+<rect class="c" style="animation-delay:0.41s" x="68" y="132" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2025-12-27</title></rect>
+<rect class="c" style="animation-delay:0.39s" x="82" y="48" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2025-12-28</title></rect>
+<rect class="c" style="animation-delay:0.40s" x="82" y="62" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2025-12-29</title></rect>
+<rect class="c" style="animation-delay:0.41s" x="82" y="76" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2025-12-30</title></rect>
+<rect class="c" style="animation-delay:0.42s" x="82" y="90" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2025-12-31</title></rect>
+<rect class="c" style="animation-delay:0.43s" x="82" y="104" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-01-01</title></rect>
+<rect class="c" style="animation-delay:0.45s" x="82" y="118" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-01-02</title></rect>
+<rect class="c" style="animation-delay:0.46s" x="82" y="132" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-01-03</title></rect>
+<rect class="c" style="animation-delay:0.43s" x="96" y="48" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-01-04</title></rect>
+<rect class="c" style="animation-delay:0.44s" x="96" y="62" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-01-05</title></rect>
+<rect class="c" style="animation-delay:0.45s" x="96" y="76" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-01-06</title></rect>
+<rect class="c" style="animation-delay:0.47s" x="96" y="90" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-01-07</title></rect>
+<rect class="c" style="animation-delay:0.48s" x="96" y="104" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-01-08</title></rect>
+<rect class="c" style="animation-delay:0.49s" x="96" y="118" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-01-09</title></rect>
+<rect class="c" style="animation-delay:0.50s" x="96" y="132" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-01-10</title></rect>
+<rect class="c" style="animation-delay:0.47s" x="110" y="48" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-01-11</title></rect>
+<rect class="c" style="animation-delay:0.49s" x="110" y="62" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-01-12</title></rect>
+<rect class="c" style="animation-delay:0.50s" x="110" y="76" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-01-13</title></rect>
+<rect class="c" style="animation-delay:0.51s" x="110" y="90" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-01-14</title></rect>
+<rect class="c" style="animation-delay:0.52s" x="110" y="104" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-01-15</title></rect>
+<rect class="c" style="animation-delay:0.53s" x="110" y="118" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-01-16</title></rect>
+<rect class="c" style="animation-delay:0.55s" x="110" y="132" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-01-17</title></rect>
+<rect class="c" style="animation-delay:0.52s" x="124" y="48" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-01-18</title></rect>
+<rect class="c" style="animation-delay:0.53s" x="124" y="62" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-01-19</title></rect>
+<rect class="c" style="animation-delay:0.54s" x="124" y="76" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-01-20</title></rect>
+<rect class="c" style="animation-delay:0.56s" x="124" y="90" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-01-21</title></rect>
+<rect class="c" style="animation-delay:0.57s" x="124" y="104" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-01-22</title></rect>
+<rect class="c" style="animation-delay:0.58s" x="124" y="118" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-01-23</title></rect>
+<rect class="c" style="animation-delay:0.59s" x="124" y="132" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-01-24</title></rect>
+<rect class="c" style="animation-delay:0.56s" x="138" y="48" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-01-25</title></rect>
+<rect class="c" style="animation-delay:0.58s" x="138" y="62" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-01-26</title></rect>
+<rect class="c" style="animation-delay:0.59s" x="138" y="76" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-01-27</title></rect>
+<rect class="c" style="animation-delay:0.60s" x="138" y="90" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-01-28</title></rect>
+<rect class="c" style="animation-delay:0.61s" x="138" y="104" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-01-29</title></rect>
+<rect class="c" style="animation-delay:0.62s" x="138" y="118" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-01-30</title></rect>
+<rect class="c" style="animation-delay:0.64s" x="138" y="132" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-01-31</title></rect>
+<rect class="c" style="animation-delay:0.61s" x="152" y="48" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-02-01</title></rect>
+<rect class="c" style="animation-delay:0.62s" x="152" y="62" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-02-02</title></rect>
+<rect class="c" style="animation-delay:0.63s" x="152" y="76" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-02-03</title></rect>
+<rect class="c" style="animation-delay:0.65s" x="152" y="90" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-02-04</title></rect>
+<rect class="c" style="animation-delay:0.66s" x="152" y="104" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-02-05</title></rect>
+<rect class="c" style="animation-delay:0.67s" x="152" y="118" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-02-06</title></rect>
+<rect class="c" style="animation-delay:0.68s" x="152" y="132" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-02-07</title></rect>
+<rect class="c" style="animation-delay:0.66s" x="166" y="48" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-02-08</title></rect>
+<rect class="c" style="animation-delay:0.67s" x="166" y="62" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-02-09</title></rect>
+<rect class="c" style="animation-delay:0.68s" x="166" y="76" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-02-10</title></rect>
+<rect class="c" style="animation-delay:0.69s" x="166" y="90" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-02-11</title></rect>
+<rect class="c" style="animation-delay:0.70s" x="166" y="104" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-02-12</title></rect>
+<rect class="c" style="animation-delay:0.72s" x="166" y="118" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-02-13</title></rect>
+<rect class="c" style="animation-delay:0.73s" x="166" y="132" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-02-14</title></rect>
+<rect class="c" style="animation-delay:0.70s" x="180" y="48" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-02-15</title></rect>
+<rect class="c" style="animation-delay:0.71s" x="180" y="62" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-02-16</title></rect>
+<rect class="c" style="animation-delay:0.72s" x="180" y="76" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-02-17</title></rect>
+<rect class="c" style="animation-delay:0.74s" x="180" y="90" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-02-18</title></rect>
+<rect class="c" style="animation-delay:0.75s" x="180" y="104" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-02-19</title></rect>
+<rect class="c" style="animation-delay:0.76s" x="180" y="118" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-02-20</title></rect>
+<rect class="c" style="animation-delay:0.77s" x="180" y="132" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-02-21</title></rect>
+<rect class="c" style="animation-delay:0.74s" x="194" y="48" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-02-22</title></rect>
+<rect class="c" style="animation-delay:0.76s" x="194" y="62" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-02-23</title></rect>
+<rect class="c" style="animation-delay:0.77s" x="194" y="76" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-02-24</title></rect>
+<rect class="c" style="animation-delay:0.78s" x="194" y="90" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-02-25</title></rect>
+<rect class="c" style="animation-delay:0.79s" x="194" y="104" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-02-26</title></rect>
+<rect class="c" style="animation-delay:0.80s" x="194" y="118" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-02-27</title></rect>
+<rect class="c" style="animation-delay:0.82s" x="194" y="132" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-02-28</title></rect>
+<rect class="c" style="animation-delay:0.79s" x="208" y="48" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-03-01</title></rect>
+<rect class="c" style="animation-delay:0.80s" x="208" y="62" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-03-02</title></rect>
+<rect class="c" style="animation-delay:0.81s" x="208" y="76" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-03-03</title></rect>
+<rect class="c" style="animation-delay:0.83s" x="208" y="90" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-03-04</title></rect>
+<rect class="c" style="animation-delay:0.84s" x="208" y="104" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-03-05</title></rect>
+<rect class="c" style="animation-delay:0.85s" x="208" y="118" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-03-06</title></rect>
+<rect class="c" style="animation-delay:0.86s" x="208" y="132" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-03-07</title></rect>
+<rect class="c" style="animation-delay:0.83s" x="222" y="48" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-03-08</title></rect>
+<rect class="c" style="animation-delay:0.85s" x="222" y="62" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-03-09</title></rect>
+<rect class="c" style="animation-delay:0.86s" x="222" y="76" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-03-10</title></rect>
+<rect class="c" style="animation-delay:0.87s" x="222" y="90" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-03-11</title></rect>
+<rect class="c" style="animation-delay:0.88s" x="222" y="104" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-03-12</title></rect>
+<rect class="c" style="animation-delay:0.90s" x="222" y="118" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-03-13</title></rect>
+<rect class="c" style="animation-delay:0.91s" x="222" y="132" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-03-14</title></rect>
+<rect class="c" style="animation-delay:0.88s" x="236" y="48" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-03-15</title></rect>
+<rect class="c" style="animation-delay:0.89s" x="236" y="62" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-03-16</title></rect>
+<rect class="c" style="animation-delay:0.90s" x="236" y="76" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-03-17</title></rect>
+<rect class="c" style="animation-delay:0.92s" x="236" y="90" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-03-18</title></rect>
+<rect class="c" style="animation-delay:0.93s" x="236" y="104" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-03-19</title></rect>
+<rect class="c" style="animation-delay:0.94s" x="236" y="118" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-03-20</title></rect>
+<rect class="c" style="animation-delay:0.95s" x="236" y="132" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-03-21</title></rect>
+<rect class="c" style="animation-delay:0.92s" x="250" y="48" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-03-22</title></rect>
+<rect class="c" style="animation-delay:0.94s" x="250" y="62" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-03-23</title></rect>
+<rect class="c" style="animation-delay:0.95s" x="250" y="76" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-03-24</title></rect>
+<rect class="c" style="animation-delay:0.96s" x="250" y="90" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-03-25</title></rect>
+<rect class="c" style="animation-delay:0.97s" x="250" y="104" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-03-26</title></rect>
+<rect class="c" style="animation-delay:0.98s" x="250" y="118" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-03-27</title></rect>
+<rect class="c" style="animation-delay:1.00s" x="250" y="132" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-03-28</title></rect>
+<rect class="c" style="animation-delay:0.97s" x="264" y="48" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-03-29</title></rect>
+<rect class="c" style="animation-delay:0.98s" x="264" y="62" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-03-30</title></rect>
+<rect class="c" style="animation-delay:0.99s" x="264" y="76" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-03-31</title></rect>
+<rect class="c" style="animation-delay:1.01s" x="264" y="90" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-04-01</title></rect>
+<rect class="c" style="animation-delay:1.02s" x="264" y="104" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-04-02</title></rect>
+<rect class="c" style="animation-delay:1.03s" x="264" y="118" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-04-03</title></rect>
+<rect class="c" style="animation-delay:1.04s" x="264" y="132" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-04-04</title></rect>
+<rect class="c" style="animation-delay:1.02s" x="278" y="48" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-04-05</title></rect>
+<rect class="c" style="animation-delay:1.03s" x="278" y="62" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-04-06</title></rect>
+<rect class="c" style="animation-delay:1.04s" x="278" y="76" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-04-07</title></rect>
+<rect class="c" style="animation-delay:1.05s" x="278" y="90" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-04-08</title></rect>
+<rect class="c" style="animation-delay:1.06s" x="278" y="104" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-04-09</title></rect>
+<rect class="c" style="animation-delay:1.08s" x="278" y="118" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-04-10</title></rect>
+<rect class="c" style="animation-delay:1.09s" x="278" y="132" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-04-11</title></rect>
+<rect class="c" style="animation-delay:1.06s" x="292" y="48" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-04-12</title></rect>
+<rect class="c" style="animation-delay:1.07s" x="292" y="62" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-04-13</title></rect>
+<rect class="c" style="animation-delay:1.08s" x="292" y="76" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-04-14</title></rect>
+<rect class="c" style="animation-delay:1.10s" x="292" y="90" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-04-15</title></rect>
+<rect class="c" style="animation-delay:1.11s" x="292" y="104" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-04-16</title></rect>
+<rect class="c" style="animation-delay:1.12s" x="292" y="118" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-04-17</title></rect>
+<rect class="c" style="animation-delay:1.13s" x="292" y="132" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-04-18</title></rect>
+<rect class="c" style="animation-delay:1.10s" x="306" y="48" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-04-19</title></rect>
+<rect class="c" style="animation-delay:1.12s" x="306" y="62" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-04-20</title></rect>
+<rect class="c" style="animation-delay:1.13s" x="306" y="76" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-04-21</title></rect>
+<rect class="c" style="animation-delay:1.14s" x="306" y="90" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-04-22</title></rect>
+<rect class="c" style="animation-delay:1.15s" x="306" y="104" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-04-23</title></rect>
+<rect class="c" style="animation-delay:1.17s" x="306" y="118" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-04-24</title></rect>
+<rect class="c" style="animation-delay:1.18s" x="306" y="132" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-04-25</title></rect>
+<rect class="c" style="animation-delay:1.15s" x="320" y="48" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-04-26</title></rect>
+<rect class="c" style="animation-delay:1.16s" x="320" y="62" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-04-27</title></rect>
+<rect class="c" style="animation-delay:1.17s" x="320" y="76" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-04-28</title></rect>
+<rect class="c" style="animation-delay:1.19s" x="320" y="90" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-04-29</title></rect>
+<rect class="c" style="animation-delay:1.20s" x="320" y="104" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-04-30</title></rect>
+<rect class="c" style="animation-delay:1.21s" x="320" y="118" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-05-01</title></rect>
+<rect class="c" style="animation-delay:1.22s" x="320" y="132" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-05-02</title></rect>
+<rect class="c" style="animation-delay:1.19s" x="334" y="48" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-05-03</title></rect>
+<rect class="c" style="animation-delay:1.21s" x="334" y="62" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-05-04</title></rect>
+<rect class="c" style="animation-delay:1.22s" x="334" y="76" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-05-05</title></rect>
+<rect class="c" style="animation-delay:1.23s" x="334" y="90" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-05-06</title></rect>
+<rect class="c" style="animation-delay:1.24s" x="334" y="104" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-05-07</title></rect>
+<rect class="c" style="animation-delay:1.25s" x="334" y="118" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-05-08</title></rect>
+<rect class="c" style="animation-delay:1.27s" x="334" y="132" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-05-09</title></rect>
+<rect class="c" style="animation-delay:1.24s" x="348" y="48" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-05-10</title></rect>
+<rect class="c" style="animation-delay:1.25s" x="348" y="62" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-05-11</title></rect>
+<rect class="c" style="animation-delay:1.26s" x="348" y="76" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-05-12</title></rect>
+<rect class="c" style="animation-delay:1.28s" x="348" y="90" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-05-13</title></rect>
+<rect class="c" style="animation-delay:1.29s" x="348" y="104" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-05-14</title></rect>
+<rect class="c" style="animation-delay:1.30s" x="348" y="118" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-05-15</title></rect>
+<rect class="c" style="animation-delay:1.31s" x="348" y="132" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-05-16</title></rect>
+<rect class="c" style="animation-delay:1.28s" x="362" y="48" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-05-17</title></rect>
+<rect class="c" style="animation-delay:1.30s" x="362" y="62" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-05-18</title></rect>
+<rect class="c" style="animation-delay:1.31s" x="362" y="76" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-05-19</title></rect>
+<rect class="c" style="animation-delay:1.32s" x="362" y="90" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-05-20</title></rect>
+<rect class="c" style="animation-delay:1.33s" x="362" y="104" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-05-21</title></rect>
+<rect class="c" style="animation-delay:1.34s" x="362" y="118" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-05-22</title></rect>
+<rect class="c" style="animation-delay:1.36s" x="362" y="132" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-05-23</title></rect>
+<rect class="c" style="animation-delay:1.33s" x="376" y="48" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-05-24</title></rect>
+<rect class="c" style="animation-delay:1.34s" x="376" y="62" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-05-25</title></rect>
+<rect class="c" style="animation-delay:1.35s" x="376" y="76" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-05-26</title></rect>
+<rect class="c" style="animation-delay:1.37s" x="376" y="90" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-05-27</title></rect>
+<rect class="c" style="animation-delay:1.38s" x="376" y="104" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-05-28</title></rect>
+<rect class="c" style="animation-delay:1.39s" x="376" y="118" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-05-29</title></rect>
+<rect class="c" style="animation-delay:1.40s" x="376" y="132" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-05-30</title></rect>
+<rect class="c" style="animation-delay:1.38s" x="390" y="48" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-05-31</title></rect>
+<rect class="c" style="animation-delay:1.39s" x="390" y="62" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-06-01</title></rect>
+<rect class="c" style="animation-delay:1.40s" x="390" y="76" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-06-02</title></rect>
+<rect class="c" style="animation-delay:1.41s" x="390" y="90" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-06-03</title></rect>
+<rect class="c" style="animation-delay:1.42s" x="390" y="104" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-06-04</title></rect>
+<rect class="c" style="animation-delay:1.44s" x="390" y="118" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-06-05</title></rect>
+<rect class="c" style="animation-delay:1.45s" x="390" y="132" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-06-06</title></rect>
+<rect class="c" style="animation-delay:1.42s" x="404" y="48" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-06-07</title></rect>
+<rect class="c" style="animation-delay:1.43s" x="404" y="62" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-06-08</title></rect>
+<rect class="c" style="animation-delay:1.44s" x="404" y="76" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-06-09</title></rect>
+<rect class="c" style="animation-delay:1.46s" x="404" y="90" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-06-10</title></rect>
+<rect class="c" style="animation-delay:1.47s" x="404" y="104" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-06-11</title></rect>
+<rect class="c" style="animation-delay:1.48s" x="404" y="118" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-06-12</title></rect>
+<rect class="c" style="animation-delay:1.49s" x="404" y="132" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-06-13</title></rect>
+<rect class="c" style="animation-delay:1.46s" x="418" y="48" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-06-14</title></rect>
+<rect class="c" style="animation-delay:1.48s" x="418" y="62" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-06-15</title></rect>
+<rect class="c" style="animation-delay:1.49s" x="418" y="76" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-06-16</title></rect>
+<rect class="c" style="animation-delay:1.50s" x="418" y="90" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-06-17</title></rect>
+<rect class="c" style="animation-delay:1.51s" x="418" y="104" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-06-18</title></rect>
+<rect class="c" style="animation-delay:1.52s" x="418" y="118" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-06-19</title></rect>
+<rect class="c" style="animation-delay:1.54s" x="418" y="132" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-06-20</title></rect>
+<rect class="c" style="animation-delay:1.51s" x="432" y="48" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-06-21</title></rect>
+<rect class="c on" style="animation-delay:1.52s, 6.35s" x="432" y="62" width="11" height="11" rx="2.5" fill="#0e4429"><title>1 contribution on 2026-06-22</title></rect>
+<rect class="c" style="animation-delay:1.53s" x="432" y="76" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-06-23</title></rect>
+<rect class="c" style="animation-delay:1.55s" x="432" y="90" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-06-24</title></rect>
+<rect class="c" style="animation-delay:1.56s" x="432" y="104" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-06-25</title></rect>
+<rect class="c" style="animation-delay:1.57s" x="432" y="118" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-06-26</title></rect>
+<rect class="c" style="animation-delay:1.58s" x="432" y="132" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-06-27</title></rect>
+<rect class="c" style="animation-delay:1.55s" x="446" y="48" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-06-28</title></rect>
+<rect class="c" style="animation-delay:1.57s" x="446" y="62" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-06-29</title></rect>
+<rect class="c" style="animation-delay:1.58s" x="446" y="76" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-06-30</title></rect>
+<rect class="c" style="animation-delay:1.59s" x="446" y="90" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-07-01</title></rect>
+<rect class="c" style="animation-delay:1.60s" x="446" y="104" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-07-02</title></rect>
+<rect class="c" style="animation-delay:1.61s" x="446" y="118" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-07-03</title></rect>
+<rect class="c" style="animation-delay:1.63s" x="446" y="132" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-07-04</title></rect>
+<rect class="c" style="animation-delay:1.60s" x="460" y="48" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-07-05</title></rect>
+<rect class="c" style="animation-delay:1.61s" x="460" y="62" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-07-06</title></rect>
+<rect class="c" style="animation-delay:1.62s" x="460" y="76" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-07-07</title></rect>
+<rect class="c" style="animation-delay:1.64s" x="460" y="90" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-07-08</title></rect>
+<rect class="c" style="animation-delay:1.65s" x="460" y="104" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-07-09</title></rect>
+<rect class="c" style="animation-delay:1.66s" x="460" y="118" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-07-10</title></rect>
+<rect class="c" style="animation-delay:1.67s" x="460" y="132" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-07-11</title></rect>
+<rect class="c" style="animation-delay:1.65s" x="474" y="48" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-07-12</title></rect>
+<rect class="c" style="animation-delay:1.66s" x="474" y="62" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-07-13</title></rect>
+<rect class="c on" style="animation-delay:1.67s, 6.55s" x="474" y="76" width="11" height="11" rx="2.5" fill="#0e4429"><title>2 contributions on 2026-07-14</title></rect>
+<rect class="c" style="animation-delay:1.68s" x="474" y="90" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-07-15</title></rect>
+<rect class="c on" style="animation-delay:1.69s, 6.55s" x="474" y="104" width="11" height="11" rx="2.5" fill="#0e4429"><title>7 contributions on 2026-07-16</title></rect>
+<rect class="c" style="animation-delay:1.71s" x="474" y="118" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-07-17</title></rect>
+<rect class="c" style="animation-delay:1.72s" x="474" y="132" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-07-18</title></rect>
+<rect class="c" style="animation-delay:1.69s" x="488" y="48" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-07-19</title></rect>
+<rect class="c" style="animation-delay:1.70s" x="488" y="62" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-07-20</title></rect>
+<rect class="c on" style="animation-delay:1.71s, 6.61s" x="488" y="76" width="11" height="11" rx="2.5" fill="#006d32"><title>17 contributions on 2026-07-21</title></rect>
+<rect class="c" style="animation-delay:1.73s" x="488" y="90" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-07-22</title></rect>
+<rect class="c on" style="animation-delay:1.74s, 6.61s" x="488" y="104" width="11" height="11" rx="2.5" fill="#0e4429"><title>5 contributions on 2026-07-23</title></rect>
+<rect class="c" style="animation-delay:1.75s" x="488" y="118" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-07-24</title></rect>
+<rect class="c" style="animation-delay:1.76s" x="488" y="132" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-07-25</title></rect>
+<rect class="c" style="animation-delay:1.73s" x="502" y="48" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-07-26</title></rect>
+<rect class="c on" style="animation-delay:1.75s, 6.68s" x="502" y="62" width="11" height="11" rx="2.5" fill="#0e4429"><title>3 contributions on 2026-07-27</title></rect>
+<rect class="c" style="animation-delay:1.76s" x="502" y="76" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-07-28</title></rect>
+<rect class="c on" style="animation-delay:1.77s, 6.68s" x="502" y="90" width="11" height="11" rx="2.5" fill="#0e4429"><title>1 contribution on 2026-07-29</title></rect>
+<rect class="c" style="animation-delay:1.78s" x="502" y="104" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-07-30</title></rect>
+<rect class="c" style="animation-delay:1.79s" x="502" y="118" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-07-31</title></rect>
+<rect class="c" style="animation-delay:1.81s" x="502" y="132" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-08-01</title></rect>
+<rect class="c" style="animation-delay:1.78s" x="516" y="48" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-08-02</title></rect>
+<rect class="c" style="animation-delay:1.79s" x="516" y="62" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-08-03</title></rect>
+<rect class="c" style="animation-delay:1.80s" x="516" y="76" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-08-04</title></rect>
+<rect class="c" style="animation-delay:1.82s" x="516" y="90" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-08-05</title></rect>
+<rect class="c" style="animation-delay:1.83s" x="516" y="104" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-08-06</title></rect>
+<rect class="c" style="animation-delay:1.84s" x="516" y="118" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-08-07</title></rect>
+<rect class="c on" style="animation-delay:1.85s, 6.74s" x="516" y="132" width="11" height="11" rx="2.5" fill="#0e4429"><title>1 contribution on 2026-08-08</title></rect>
+<rect class="c on" style="animation-delay:1.82s, 6.81s" x="530" y="48" width="11" height="11" rx="2.5" fill="#006d32"><title>12 contributions on 2026-08-09</title></rect>
+<rect class="c on" style="animation-delay:1.84s, 6.81s" x="530" y="62" width="11" height="11" rx="2.5" fill="#006d32"><title>17 contributions on 2026-08-10</title></rect>
+<rect class="c on" style="animation-delay:1.85s, 6.81s" x="530" y="76" width="11" height="11" rx="2.5" fill="#0e4429"><title>6 contributions on 2026-08-11</title></rect>
+<rect class="c on" style="animation-delay:1.86s, 6.81s" x="530" y="90" width="11" height="11" rx="2.5" fill="#0e4429"><title>4 contributions on 2026-08-12</title></rect>
+<rect class="c on" style="animation-delay:1.87s, 6.81s" x="530" y="104" width="11" height="11" rx="2.5" fill="#0e4429"><title>1 contribution on 2026-08-13</title></rect>
+<rect class="c" style="animation-delay:1.89s" x="530" y="118" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-08-14</title></rect>
+<rect class="c" style="animation-delay:1.90s" x="530" y="132" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-08-15</title></rect>
+<rect class="c on" style="animation-delay:1.87s, 6.88s" x="544" y="48" width="11" height="11" rx="2.5" fill="#0e4429"><title>8 contributions on 2026-08-16</title></rect>
+<rect class="c on" style="animation-delay:1.88s, 6.88s" x="544" y="62" width="11" height="11" rx="2.5" fill="#006d32"><title>17 contributions on 2026-08-17</title></rect>
+<rect class="c" style="animation-delay:1.89s" x="544" y="76" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-08-18</title></rect>
+<rect class="c" style="animation-delay:1.91s" x="544" y="90" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-08-19</title></rect>
+<rect class="c" style="animation-delay:1.92s" x="544" y="104" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-08-20</title></rect>
+<rect class="c" style="animation-delay:1.93s" x="544" y="118" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-08-21</title></rect>
+<rect class="c" style="animation-delay:1.94s" x="544" y="132" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-08-22</title></rect>
+<rect class="c on" style="animation-delay:1.92s, 6.94s" x="558" y="48" width="11" height="11" rx="2.5" fill="#0e4429"><title>2 contributions on 2026-08-23</title></rect>
+<rect class="c on" style="animation-delay:1.93s, 6.94s" x="558" y="62" width="11" height="11" rx="2.5" fill="#0e4429"><title>1 contribution on 2026-08-24</title></rect>
+<rect class="c" style="animation-delay:1.94s" x="558" y="76" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-08-25</title></rect>
+<rect class="c" style="animation-delay:1.95s" x="558" y="90" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-08-26</title></rect>
+<rect class="c" style="animation-delay:1.96s" x="558" y="104" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-08-27</title></rect>
+<rect class="c" style="animation-delay:1.98s" x="558" y="118" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-08-28</title></rect>
+<rect class="c" style="animation-delay:1.99s" x="558" y="132" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-08-29</title></rect>
+<rect class="c on" style="animation-delay:1.96s, 7.01s" x="572" y="48" width="11" height="11" rx="2.5" fill="#0e4429"><title>2 contributions on 2026-08-30</title></rect>
+<rect class="c" style="animation-delay:1.97s" x="572" y="62" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-08-31</title></rect>
+<rect class="c" style="animation-delay:1.98s" x="572" y="76" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-09-01</title></rect>
+<rect class="c" style="animation-delay:2.00s" x="572" y="90" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-09-02</title></rect>
+<rect class="c" style="animation-delay:2.01s" x="572" y="104" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-09-03</title></rect>
+<rect class="c on" style="animation-delay:2.02s, 7.01s" x="572" y="118" width="11" height="11" rx="2.5" fill="#0e4429"><title>1 contribution on 2026-09-04</title></rect>
+<rect class="c" style="animation-delay:2.03s" x="572" y="132" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-09-05</title></rect>
+<rect class="c" style="animation-delay:2.00s" x="586" y="48" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-09-06</title></rect>
+<rect class="c" style="animation-delay:2.02s" x="586" y="62" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-09-07</title></rect>
+<rect class="c" style="animation-delay:2.03s" x="586" y="76" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-09-08</title></rect>
+<rect class="c" style="animation-delay:2.04s" x="586" y="90" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-09-09</title></rect>
+<rect class="c" style="animation-delay:2.05s" x="586" y="104" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-09-10</title></rect>
+<rect class="c" style="animation-delay:2.06s" x="586" y="118" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-09-11</title></rect>
+<rect class="c" style="animation-delay:2.08s" x="586" y="132" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-09-12</title></rect>
+<rect class="c" style="animation-delay:2.05s" x="600" y="48" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-09-13</title></rect>
+<rect class="c" style="animation-delay:2.06s" x="600" y="62" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-09-14</title></rect>
+<rect class="c" style="animation-delay:2.07s" x="600" y="76" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-09-15</title></rect>
+<rect class="c" style="animation-delay:2.09s" x="600" y="90" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-09-16</title></rect>
+<rect class="c" style="animation-delay:2.10s" x="600" y="104" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-09-17</title></rect>
+<rect class="c" style="animation-delay:2.11s" x="600" y="118" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-09-18</title></rect>
+<rect class="c on" style="animation-delay:2.12s, 7.14s" x="600" y="132" width="11" height="11" rx="2.5" fill="#0e4429"><title>2 contributions on 2026-09-19</title></rect>
+<rect class="c" style="animation-delay:2.09s" x="614" y="48" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-09-20</title></rect>
+<rect class="c on" style="animation-delay:2.11s, 7.20s" x="614" y="62" width="11" height="11" rx="2.5" fill="#0e4429"><title>2 contributions on 2026-09-21</title></rect>
+<rect class="c" style="animation-delay:2.12s" x="614" y="76" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-09-22</title></rect>
+<rect class="c on" style="animation-delay:2.13s, 7.20s" x="614" y="90" width="11" height="11" rx="2.5" fill="#0e4429"><title>1 contribution on 2026-09-23</title></rect>
+<rect class="c on" style="animation-delay:2.14s, 7.20s" x="614" y="104" width="11" height="11" rx="2.5" fill="#0e4429"><title>2 contributions on 2026-09-24</title></rect>
+<rect class="c" style="animation-delay:2.15s" x="614" y="118" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-09-25</title></rect>
+<rect class="c" style="animation-delay:2.17s" x="614" y="132" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-09-26</title></rect>
+<rect class="c on" style="animation-delay:2.14s, 7.27s" x="628" y="48" width="11" height="11" rx="2.5" fill="#0e4429"><title>7 contributions on 2026-09-27</title></rect>
+<rect class="c" style="animation-delay:2.15s" x="628" y="62" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-09-28</title></rect>
+<rect class="c" style="animation-delay:2.16s" x="628" y="76" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-09-29</title></rect>
+<rect class="c on" style="animation-delay:2.18s, 7.27s" x="628" y="90" width="11" height="11" rx="2.5" fill="#0e4429"><title>2 contributions on 2026-09-30</title></rect>
+<rect class="c on" style="animation-delay:2.19s, 7.27s" x="628" y="104" width="11" height="11" rx="2.5" fill="#006d32"><title>18 contributions on 2026-10-01</title></rect>
+<rect class="c" style="animation-delay:2.20s" x="628" y="118" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-10-02</title></rect>
+<rect class="c on" style="animation-delay:2.21s, 7.27s" x="628" y="132" width="11" height="11" rx="2.5" fill="#006d32"><title>16 contributions on 2026-10-03</title></rect>
+<rect class="c on" style="animation-delay:2.18s, 7.33s" x="642" y="48" width="11" height="11" rx="2.5" fill="#26a641"><title>25 contributions on 2026-10-04</title></rect>
+<rect class="c on" style="animation-delay:2.20s, 7.33s" x="642" y="62" width="11" height="11" rx="2.5" fill="#0e4429"><title>2 contributions on 2026-10-05</title></rect>
+<rect class="c" style="animation-delay:2.21s" x="642" y="76" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-10-06</title></rect>
+<rect class="c" style="animation-delay:2.22s" x="642" y="90" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-10-07</title></rect>
+<rect class="c" style="animation-delay:2.23s" x="642" y="104" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-10-08</title></rect>
+<rect class="c" style="animation-delay:2.24s" x="642" y="118" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-10-09</title></rect>
+<rect class="c" style="animation-delay:2.26s" x="642" y="132" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-10-10</title></rect>
+<rect class="c" style="animation-delay:2.23s" x="656" y="48" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-10-11</title></rect>
+<rect class="c" style="animation-delay:2.24s" x="656" y="62" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-10-12</title></rect>
+<rect class="c" style="animation-delay:2.25s" x="656" y="76" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-10-13</title></rect>
+<rect class="c" style="animation-delay:2.27s" x="656" y="90" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-10-14</title></rect>
+<rect class="c" style="animation-delay:2.28s" x="656" y="104" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-10-15</title></rect>
+<rect class="c on" style="animation-delay:2.29s, 7.40s" x="656" y="118" width="11" height="11" rx="2.5" fill="#0e4429"><title>4 contributions on 2026-10-16</title></rect>
+<rect class="c on" style="animation-delay:2.30s, 7.40s" x="656" y="132" width="11" height="11" rx="2.5" fill="#0e4429"><title>10 contributions on 2026-10-17</title></rect>
+<rect class="c" style="animation-delay:2.27s" x="670" y="48" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-10-18</title></rect>
+<rect class="c on" style="animation-delay:2.29s, 7.46s" x="670" y="62" width="11" height="11" rx="2.5" fill="#0e4429"><title>4 contributions on 2026-10-19</title></rect>
+<rect class="c" style="animation-delay:2.30s" x="670" y="76" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-10-20</title></rect>
+<rect class="c" style="animation-delay:2.31s" x="670" y="90" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-10-21</title></rect>
+<rect class="c" style="animation-delay:2.32s" x="670" y="104" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-10-22</title></rect>
+<rect class="c on" style="animation-delay:2.33s, 7.46s" x="670" y="118" width="11" height="11" rx="2.5" fill="#0e4429"><title>9 contributions on 2026-10-23</title></rect>
+<rect class="c on" style="animation-delay:2.35s, 7.46s" x="670" y="132" width="11" height="11" rx="2.5" fill="#26a641"><title>26 contributions on 2026-10-24</title></rect>
+<rect class="c on" style="animation-delay:2.32s, 7.53s" x="684" y="48" width="11" height="11" rx="2.5" fill="#006d32"><title>14 contributions on 2026-10-25</title></rect>
+<rect class="c on" style="animation-delay:2.33s, 7.53s" x="684" y="62" width="11" height="11" rx="2.5" fill="#26a641"><title>31 contributions on 2026-10-26</title></rect>
+<rect class="c on" style="animation-delay:2.34s, 7.53s" x="684" y="76" width="11" height="11" rx="2.5" fill="#0e4429"><title>10 contributions on 2026-10-27</title></rect>
+<rect class="c on" style="animation-delay:2.36s, 7.53s" x="684" y="90" width="11" height="11" rx="2.5" fill="#006d32"><title>14 contributions on 2026-10-28</title></rect>
+<rect class="c on" style="animation-delay:2.37s, 7.53s" x="684" y="104" width="11" height="11" rx="2.5" fill="#39d353"><title>54 contributions on 2026-10-29</title></rect>
+<rect class="c" style="animation-delay:2.38s" x="684" y="118" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-10-30</title></rect>
+<rect class="c" style="animation-delay:2.39s" x="684" y="132" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-10-31</title></rect>
+<rect class="c" style="animation-delay:2.36s" x="698" y="48" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-11-01</title></rect>
+<rect class="c on" style="animation-delay:2.38s, 7.60s" x="698" y="62" width="11" height="11" rx="2.5" fill="#0e4429"><title>3 contributions on 2026-11-02</title></rect>
+<rect class="c on" style="animation-delay:2.39s, 7.60s" x="698" y="76" width="11" height="11" rx="2.5" fill="#26a641"><title>35 contributions on 2026-11-03</title></rect>
+<rect class="c on" style="animation-delay:2.40s, 7.60s" x="698" y="90" width="11" height="11" rx="2.5" fill="#006d32"><title>18 contributions on 2026-11-04</title></rect>
+<rect class="c" style="animation-delay:2.41s" x="698" y="104" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-11-05</title></rect>
+<rect class="c" style="animation-delay:2.42s" x="698" y="118" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-11-06</title></rect>
+<rect class="c" style="animation-delay:2.44s" x="698" y="132" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-11-07</title></rect>
+<rect class="c" style="animation-delay:2.41s" x="712" y="48" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-11-08</title></rect>
+<rect class="c on" style="animation-delay:2.42s, 7.66s" x="712" y="62" width="11" height="11" rx="2.5" fill="#0e4429"><title>2 contributions on 2026-11-09</title></rect>
+<rect class="c" style="animation-delay:2.43s" x="712" y="76" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-11-10</title></rect>
+<rect class="c on" style="animation-delay:2.45s, 7.66s" x="712" y="90" width="11" height="11" rx="2.5" fill="#26a641"><title>27 contributions on 2026-11-11</title></rect>
+<rect class="c on" style="animation-delay:2.46s, 7.66s" x="712" y="104" width="11" height="11" rx="2.5" fill="#006d32"><title>13 contributions on 2026-11-12</title></rect>
+<rect class="c on" style="animation-delay:2.47s, 7.66s" x="712" y="118" width="11" height="11" rx="2.5" fill="#0e4429"><title>11 contributions on 2026-11-13</title></rect>
+<rect class="c on" style="animation-delay:2.48s, 7.66s" x="712" y="132" width="11" height="11" rx="2.5" fill="#0e4429"><title>1 contribution on 2026-11-14</title></rect>
+<rect class="c on" style="animation-delay:2.46s, 7.73s" x="726" y="48" width="11" height="11" rx="2.5" fill="#0e4429"><title>1 contribution on 2026-11-15</title></rect>
+<rect class="c on" style="animation-delay:2.47s, 7.73s" x="726" y="62" width="11" height="11" rx="2.5" fill="#0e4429"><title>5 contributions on 2026-11-16</title></rect>
+<rect class="c" style="animation-delay:2.48s" x="726" y="76" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-11-17</title></rect>
+<rect class="c on" style="animation-delay:2.49s, 7.73s" x="726" y="90" width="11" height="11" rx="2.5" fill="#0e4429"><title>4 contributions on 2026-11-18</title></rect>
+<rect class="c on" style="animation-delay:2.50s, 7.73s" x="726" y="104" width="11" height="11" rx="2.5" fill="#39d353"><title>131 contributions on 2026-11-19</title></rect>
+<rect class="c on" style="animation-delay:2.52s, 7.73s" x="726" y="118" width="11" height="11" rx="2.5" fill="#0e4429"><title>6 contributions on 2026-11-20</title></rect>
+<rect class="c on" style="animation-delay:2.53s, 7.73s" x="726" y="132" width="11" height="11" rx="2.5" fill="#006d32"><title>15 contributions on 2026-11-21</title></rect>
+<rect class="c on" style="animation-delay:2.50s, 7.79s" x="740" y="48" width="11" height="11" rx="2.5" fill="#0e4429"><title>9 contributions on 2026-11-22</title></rect>
+<rect class="c on" style="animation-delay:2.51s, 7.79s" x="740" y="62" width="11" height="11" rx="2.5" fill="#0e4429"><title>10 contributions on 2026-11-23</title></rect>
+<rect class="c on" style="animation-delay:2.52s, 7.79s" x="740" y="76" width="11" height="11" rx="2.5" fill="#006d32"><title>13 contributions on 2026-11-24</title></rect>
+<rect class="c on" style="animation-delay:2.54s, 7.79s" x="740" y="90" width="11" height="11" rx="2.5" fill="#0e4429"><title>5 contributions on 2026-11-25</title></rect>
+<rect class="c on" style="animation-delay:2.55s, 7.79s" x="740" y="104" width="11" height="11" rx="2.5" fill="#0e4429"><title>5 contributions on 2026-11-26</title></rect>
+<rect class="c on" style="animation-delay:2.56s, 7.79s" x="740" y="118" width="11" height="11" rx="2.5" fill="#0e4429"><title>5 contributions on 2026-11-27</title></rect>
+<rect class="c on" style="animation-delay:2.57s, 7.79s" x="740" y="132" width="11" height="11" rx="2.5" fill="#0e4429"><title>5 contributions on 2026-11-28</title></rect>
+<rect class="c on" style="animation-delay:2.54s, 7.86s" x="754" y="48" width="11" height="11" rx="2.5" fill="#0e4429"><title>5 contributions on 2026-11-29</title></rect>
+<rect class="c on" style="animation-delay:2.56s, 7.86s" x="754" y="62" width="11" height="11" rx="2.5" fill="#006d32"><title>19 contributions on 2026-11-30</title></rect>
+<rect class="c" style="animation-delay:2.57s" x="754" y="76" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-12-01</title></rect>
+<rect class="c on" style="animation-delay:2.58s, 7.86s" x="754" y="90" width="11" height="11" rx="2.5" fill="#0e4429"><title>5 contributions on 2026-12-02</title></rect>
+<rect class="c" style="animation-delay:2.59s" x="754" y="104" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-12-03</title></rect>
+<rect class="c" style="animation-delay:2.60s" x="754" y="118" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-12-04</title></rect>
+<rect class="c" style="animation-delay:2.62s" x="754" y="132" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-12-05</title></rect>
+<rect class="c" style="animation-delay:2.59s" x="768" y="48" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-12-06</title></rect>
+<rect class="c" style="animation-delay:2.60s" x="768" y="62" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-12-07</title></rect>
+<rect class="c" style="animation-delay:2.61s" x="768" y="76" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-12-08</title></rect>
+<rect class="c" style="animation-delay:2.63s" x="768" y="90" width="11" height="11" rx="2.5" fill="#161b22"><title>0 contributions on 2026-12-09</title></rect>
+<rect class="c on" style="animation-delay:2.64s, 7.92s" x="768" y="104" width="11" height="11" rx="2.5" fill="#39d353"><title>58 contributions on 2026-12-10</title></rect>
+<rect class="c on" style="animation-delay:2.65s, 7.92s" x="768" y="118" width="11" height="11" rx="2.5" fill="#39d353"><title>47 contributions on 2026-12-11</title></rect>
+<rect class="c today" style="animation-delay:2.66s, 3.16s" x="768" y="132" width="11" height="11" rx="2.5" fill="#26a641"><title>34 contributions on 2026-12-12</title></rect>
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#e3b341" stop-opacity="0"/><stop offset=".5" stop-color="#e3b341" stop-opacity=".32"/><stop offset="1" stop-color="#e3b341" stop-opacity="0"/></linearGradient></defs>
+<rect class="sweep" x="-120" y="44" width="80" height="102" fill="url(#g)"/>
+<text x="40" y="172" class="s">active days: 66   ·   longest streak: 13 days   ·   updated 2026-12-12</text>
+<text x="637" y="172">less</text>
+<rect x="669" y="162" width="11" height="11" rx="2.5" fill="#161b22"/>
+<rect x="684" y="162" width="11" height="11" rx="2.5" fill="#0e4429"/>
+<rect x="699" y="162" width="11" height="11" rx="2.5" fill="#006d32"/>
+<rect x="714" y="162" width="11" height="11" rx="2.5" fill="#26a641"/>
+<rect x="729" y="162" width="11" height="11" rx="2.5" fill="#39d353"/>
+<text x="748" y="172">more</text>
+</svg>
