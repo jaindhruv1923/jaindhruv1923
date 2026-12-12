@@ -39,7 +39,8 @@ for m in re.finditer(r'<tool-tip[^>]*for="contribution-day-component-(\d+)-(\d+)
 
 total_m = re.search(r"([\d,]+)\s+contributions?\s+in the last year", page)
 total = total_m.group(1) if total_m else str(sum(counts.values()))
-active_days = sum(1 for v in counts.values() if v > 0) if counts else sum(1 for _, l in cells.values() if l > 0)
+counts_values = list(counts.values())
+active_days = sum(1 for v in counts_values if v > 0) if counts else sum(1 for _, l in cells.values() if l > 0)
 
 # longest streak of consecutive active days
 days = sorted((d, l) for d, l in cells.values())
@@ -57,7 +58,7 @@ FONT = "Consolas, Menlo, 'DejaVu Sans Mono', monospace"
 
 o = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" '
      f'aria-label="{total} contributions in the last year">']
-o.append(f"""<style>
+o.append(f'''<style>
 text{{font-family:{FONT};fill:#8b949e;font-size:11px}}
 .t{{fill:#e3b341;font-size:13px;font-weight:bold}}
 .s{{fill:#c9d1d9;font-size:12px}}
@@ -69,7 +70,7 @@ text{{font-family:{FONT};fill:#8b949e;font-size:11px}}
 @keyframes glow{{0%,100%{{opacity:1}}50%{{opacity:.35}}}}
 .sweep{{animation:sweep 4.5s linear infinite}}
 @keyframes sweep{{from{{transform:translateX(0)}}to{{transform:translateX({W + 160}px)}}}}
-</style>""")
+</style>''')
 o.append(f'<rect width="{W}" height="{H}" rx="12" fill="#0d1117"/>')
 o.append(f'<text x="{LEFT}" y="26" class="t">{total} contributions in the last year</text>')
 
@@ -95,7 +96,8 @@ for (c, r), (date, level) in sorted(cells.items()):
     cls = "c today" if date == last_date else ("c on" if level > 0 else "c")
     n = counts.get((c, r))
     tip = f"{n} contribution{'s' if n != 1 else ''} on {date}" if n is not None else date
-    o.append(f'<rect class="{cls}" style="animation-delay:{delay:.2f}s{(f", {wave:.2f}s" if "on" in cls.split() else (f", {delay + 0.5:.2f}s" if "today" in cls else ""))}" x="{x}" y="{y}" width="{CELL}" height="{CELL}" rx="2.5" '
+    cls_split = cls.split()
+    o.append(f'<rect class="{cls}" style="animation-delay:{delay:.2f}s{(f", {wave:.2f}s" if "on" in cls_split else (f", {delay + 0.5:.2f}s" if "today" in cls else ""))}" x="{x}" y="{y}" width="{CELL}" height="{CELL}" rx="2.5" '
              f'fill="{PAL[level]}"><title>{tip}</title></rect>')
 
 # a soft light bar that sweeps across once while the cells appear
