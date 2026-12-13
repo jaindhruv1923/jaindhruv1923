@@ -9,6 +9,7 @@ import re
 import sys
 import urllib.parse
 import urllib.request
+from typing import Dict, Tuple
 
 USER, OUT = sys.argv[1], sys.argv[2]
 
@@ -19,7 +20,7 @@ req = urllib.request.Request(
 page = urllib.request.urlopen(req, timeout=30).read().decode("utf-8")
 
 # Each day cell: <td ... data-date="YYYY-MM-DD" id="contribution-day-component-R-C" data-level="N" ...>
-cells = {}
+cells: Dict[Tuple[int, int], Tuple[str, int]] = {}
 for m in re.finditer(r'<td[^>]*?data-date="([\d-]+)"[^>]*?id="contribution-day-component-(\d+)-(\d+)"[^>]*?data-level="(\d)"', page):
     date, row, col, level = m.group(1), int(m.group(2)), int(m.group(3)), int(m.group(4))
     cells[(col, row)] = (date, level)
@@ -31,7 +32,7 @@ if not cells:
     sys.exit("could not read the contribution calendar")
 
 # per-day counts from the tooltips, keyed by the cell id
-counts = {}
+counts: Dict[Tuple[int, int], int] = {}
 for m in re.finditer(r'<tool-tip[^>]*for="contribution-day-component-(\d+)-(\d+)"[^>]*>([^<]*)</tool-tip>', page):
     row, col, text = int(m.group(1)), int(m.group(2)), html.unescape(m.group(3)).strip()
     n = re.match(r"(\d+) contribution", text)
