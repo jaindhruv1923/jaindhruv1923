@@ -13,11 +13,25 @@ from typing import Dict, Tuple
 
 USER, OUT = sys.argv[1], sys.argv[2]
 
-req = urllib.request.Request(
-    f"https://github.com/users/{urllib.parse.quote(USER)}/contributions",
-    headers={"User-Agent": "profile-graph-script"},
-)
-page = urllib.request.urlopen(req, timeout=30).read().decode("utf-8")
+def fetch_contribution_page(username: str) -> str:
+    """Fetch the raw HTML contribution page for a given GitHub user.
+
+    Args:
+        username: The GitHub handle of the user.
+
+    Returns:
+        The decoded HTML string of the user's contributions page.
+
+    Raises:
+        urllib.error.HTTPError: If the user profile does not exist or cannot be reached.
+    """
+    req = urllib.request.Request(
+        f"https://github.com/users/{urllib.parse.quote(username)}/contributions",
+        headers={"User-Agent": "profile-graph-script"},
+    )
+    return urllib.request.urlopen(req, timeout=30).read().decode("utf-8")
+
+page = fetch_contribution_page(USER)
 
 # Each day cell: <td ... data-date="YYYY-MM-DD" id="contribution-day-component-R-C" data-level="N" ...>
 cells: Dict[Tuple[int, int], Tuple[str, int]] = {}
