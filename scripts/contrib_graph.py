@@ -11,6 +11,8 @@ import urllib.parse
 import urllib.request
 from typing import Dict, Tuple
 
+if len(sys.argv) < 3:
+    sys.exit("Usage: python contrib_graph.py <github_user> <output.svg>")
 USER, OUT = sys.argv[1], sys.argv[2]
 
 def fetch_contribution_page(username: str) -> str:
