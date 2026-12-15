@@ -99,9 +99,9 @@ Retail businesses generate large volumes of transaction data but lack the toolin
 | `BR-03` | Quantify revenue recoverable through win-back action | **₹4,116K** tied to at-risk/churned customers; 20% recovery ≈ **₹823K** |
 | `BR-04` | Flag where discounting is destroying margin | Discount Elasticity Simulator + Leakage & Abuse module — 299 orders, ₹34K impact |
 | `BR-05` | Recommend a profit-maximizing discount per sub-category | Profit-vs-discount elasticity curve, per sub-category |
-| `BR-06` | Surface which products should be cross-sold together | Apriori market basket analysis — **52 rules**; top: Baby Food → Diapers & Wipes, lift 9.58× |
-| `BR-07` | Predict customer lifetime value to prioritize retention spend | Random Forest CLV model — **R² = 0.930** |
-| `BR-08` | Segment customers by value and behavior | K-Means segmentation — silhouette 0.611; 119 Champion customers |
+| `BR-06` | Surface which products should be cross-sold together | Apriori market basket analysis — **248 rules** on 17,512 real retail baskets (top lift 27.86×) |
+| `BR-07` | Predict customer lifetime value to prioritize retention spend | Time-split CLV model — **R² ≈ 0.09** out of time (the earlier 0.930 came from target leakage) |
+| `BR-08` | Segment customers by value and behavior | K-Means segmentation, k = 4 — silhouette 0.330; Champions bring 64% of revenue |
 | `BR-09` | Explain retention over time, not just a snapshot | Cohort retention heatmap + survival curve — median half-life ≈ 330 days |
 | `BR-10` | Let non-technical stakeholders read findings without opening code | Auto-generated plain-English Executive Narrative |
 | `BR-11` | Let analyst users ask custom questions of the data | Live SQL Analytics Lab (DuckDB) with preset queries |

@@ -107,7 +107,7 @@
     <text x="14" y="114" class="sans" font-size="11" fill="#94A3B8">• TreeSHAP Attribution</text>
     <text x="14" y="134" class="sans" font-size="11" fill="#94A3B8">• Holt-Winters Forecast</text>
     <rect x="14" y="148" width="152" height="18" rx="4" fill="#0B0F19"/>
-    <text x="22" y="161" class="mono" font-size="9" fill="#38BDF8">R²=0.930 | AUC=0.91</text>
+    <text x="22" y="161" class="mono" font-size="9" fill="#38BDF8">AUC 0.76 | R² 0.09</text>
   </g>
 
   <!-- Pillar 4: Agentic AI & Safety -->
