@@ -128,7 +128,7 @@
       <rect x="0" y="-18" width="195" height="36" rx="8" fill="#131C2E" stroke="#1E293B" stroke-width="1"/>
       <path d="M 0 -10 L 0 10" stroke="#F59E0B" stroke-width="3"/>
       <text x="14" y="-2" fill="#F59E0B" class="mono" font-size="10" font-weight="700">PROFITARA BI</text>
-      <text x="14" y="11" fill="#E2E8F0" class="mono" font-size="10.5">R²=0.930 · ₹66.95L</text>
+      <text x="14" y="11" fill="#E2E8F0" class="mono" font-size="10.5">AUC 0.76 · ₹66.95L</text>
     </g>
 
     <!-- Badge 2: KAVACH -->

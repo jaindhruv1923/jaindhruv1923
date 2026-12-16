@@ -7,7 +7,6 @@
 <br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-jaindhruv1923-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jaindhruv1923)
-[![Portfolio](https://img.shields.io/badge/Portfolio-live_site-E3B341?style=for-the-badge&logo=googlechrome&logoColor=black)](https://jaindhruv1923.github.io/initial_portfolio_wesbite/)
 [![Email](https://img.shields.io/badge/Email-say_hello-30363D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jaindhruv1923@gmail.com)
 
 </div>
@@ -84,8 +83,8 @@ ask me:    how I check a number before sharing it
 > **Question:** in a thin-margin retail business, which customers are worth protecting, and which discounts are burning money?
 
 - End-to-end pipeline on **10,000 transactions**: Python and DuckDB for ETL, 42 analytical SQL queries, a Power BI star schema and a 13-page Streamlit app.
-- **Churn classifier (AUC 0.91)** flags **361 high-value customers at risk**; a **Random Forest CLV model (R² 0.930)** ranks who matters most.
-- **RFM segmentation** and **52 Apriori cross-sell rules** turn the models into actions a store team can take.
+- **Churn model (AUC 0.764 on future data)** beats a simple recency rule (0.659), and a cost-aware win-back policy returned **+£720** in a simulation against −£19 for random contact. The **lifetime-value model** is modest (R² about 0.09) and is reported as it is.
+- **RFM and K-Means (k = 4)** segmentation and **248 Apriori cross-sell rules** on 17,512 real retail baskets turn the models into actions a store team can take.
 
 [![Repo](https://img.shields.io/badge/code-repository-181717?style=flat-square&logo=github)](https://github.com/jaindhruv1923/Project-Profitara-Retail-BI-Pipeline)
 [![Live](https://img.shields.io/badge/live-Streamlit_app-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://project-profitara-retail-bi-pipeline-kgg8tjm3e9umxkbhd86r3j.streamlit.app/)

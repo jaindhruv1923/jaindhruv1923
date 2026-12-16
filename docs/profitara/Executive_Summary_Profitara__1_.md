@@ -49,11 +49,11 @@ Total revenue of **₹6.70M** at a **4.15% net margin** (₹278K net profit), si
 
 ## 🔗 3. What should be stocked and cross-sold
 
-- Market basket analysis surfaced **52 cross-sell rules**. The strongest: **Baby Food + Diapers & Wipes** (lift **9.58×**)
-- **119 customers** are identified as high-value "Champions" via behavioral segmentation
-- A 12-month CLV model (**R² = 0.930**) ranks customers by predicted future value, independent of recent activity
+- Market basket analysis on 17,512 real retail baskets surfaced **248 cross-sell rules**; the strongest has a lift of **27.86×**
+- Four behavioural segments (k = 4); the "Champions" segment brings about **64% of revenue**
+- A time-split lifetime-value model ranks customers by predicted future spend. It is modest (**R² ≈ 0.09**): useful for ordering customers, not for forecasting exact amounts
 
-> **🟦 Recommendation:** Bundle Baby Food with Diapers & Wipes in promotions; build a loyalty tier around the 119 identified Champion customers.
+> **🟦 Recommendation:** Bundle the strongest co-purchased items in promotions; build a loyalty tier around the Champions segment.
 
 <br/>
 
