@@ -56,8 +56,7 @@ for m in re.finditer(r'<tool-tip[^>]*for="contribution-day-component-(\d+)-(\d+)
 
 total_m = re.search(r"([\d,]+)\s+contributions?\s+in the last year", page)
 total = total_m.group(1) if total_m else str(sum(counts.values()))
-counts_values = list(counts.values())
-active_days = sum(1 for v in counts_values if v > 0) if counts else sum(1 for _, l in cells.values() if l > 0)
+active_days = sum(1 for v in counts.values() if v > 0) if counts else sum(1 for _, l in cells.values() if l > 0)
 
 # longest streak of consecutive active days
 days = sorted((d, l) for d, l in cells.values())
@@ -110,11 +109,17 @@ for (c, r), (date, level) in sorted(cells.items()):
     x, y = LEFT + c * (CELL + GAP), TOP + r * (CELL + GAP)
     delay = 0.25 + c * 0.045 + r * 0.012
     wave = 4.5 - 0.45 + 4.5 * (x + 60) / (W + 160)  # cell peaks just as the 4.5s sweep passes over it
-    cls = "c today" if date == last_date else ("c on" if level > 0 else "c")
+    is_today = date == last_date
+    cls = "c today" if is_today else ("c on" if level > 0 else "c")
     n = counts.get((c, r))
     tip = f"{n} contribution{'s' if n != 1 else ''} on {date}" if n is not None else date
-    cls_split = cls.split()
-    o.append(f'<rect class="{cls}" style="animation-delay:{delay:.2f}s{(f", {wave:.2f}s" if "on" in cls_split else (f", {delay + 0.5:.2f}s" if "today" in cls else ""))}" x="{x}" y="{y}" width="{CELL}" height="{CELL}" rx="2.5" '
+    if is_today:
+        anim_style = f"animation-delay:{delay:.2f}s, {delay + 0.5:.2f}s"
+    elif level > 0:
+        anim_style = f"animation-delay:{delay:.2f}s, {wave:.2f}s"
+    else:
+        anim_style = f"animation-delay:{delay:.2f}s"
+    o.append(f'<rect class="{cls}" style="{anim_style}" x="{x}" y="{y}" width="{CELL}" height="{CELL}" rx="2.5" '
              f'fill="{PAL[level]}"><title>{tip}</title></rect>')
 
 # a soft light bar that sweeps across once while the cells appear
