@@ -7,7 +7,6 @@
 <br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-jaindhruv1923-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jaindhruv1923)
-[![Portfolio](https://img.shields.io/badge/Portfolio-live_site-E3B341?style=for-the-badge&logo=googlechrome&logoColor=black)](https://jaindhruv1923.github.io/initial_portfolio_wesbite/)
 [![Email](https://img.shields.io/badge/Email-say_hello-30363D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jaindhruv1923@gmail.com)
 
 </div>
